@@ -16,9 +16,6 @@
   <a href="https://www.instagram.com/yoratsuki">
     <img src="https://img.shields.io/badge/Instagram-@yoratsuki-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://www.tiktok.com/@yoratsuki.yt">
-    <img src="https://img.shields.io/badge/TikTok-@yoratsuki.yt-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-  </a>
 </p>
 
 </div>
