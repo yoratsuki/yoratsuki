@@ -168,7 +168,7 @@ Lightweight, single-file web templates and interactive anime mini-games built to
 
 <div align="center">
 
-<sub>All projects are open-source under the MIT License · Fork, remix, or drop a ⭐ if any of these help your workflow!</sub><br />
+<sub>All MIT licensed — feel free to use, fork, or tinker with anything here. Made quietly at midnight.</sub><br />
 <sub><a href="https://www.yoratsuki.my.id/">yoratsuki.my.id</a> · <a href="https://github.com/yoratsuki?tab=repositories">All Repositories</a></sub>
 
 </div>
