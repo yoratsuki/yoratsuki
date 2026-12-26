@@ -14,7 +14,6 @@
   <a href="https://www.instagram.com/yoratsuki">
     <img src="https://img.shields.io/badge/Instagram-@yoratsuki-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B132B" alt="Instagram" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Indonesia-10B981?style=for-the-badge&labelColor=0B132B" alt="Location: Indonesia" />
 </p>
 
 <sub><em>Crafting zero-dependency local desktop apps, Blogger templates, and interactive anime/manga web mini-games.</em></sub>
@@ -29,22 +28,22 @@ Four connected local Node.js apps designed to take an anime/manga video from raw
 
 <table width="100%">
   <tr>
-    <td align="center" width="25%">
+    <td align="center" valign="top" width="25%">
       <strong>01 · Write</strong><br />
       <a href="https://github.com/yoratsuki/yora-script"><strong>✍️ Yora Script</strong></a><br />
       <sub>Script, prompt cards, VO timing &amp; teleprompter</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" valign="top" width="25%">
       <strong>02 · Collect</strong><br />
       <a href="https://github.com/yoratsuki/yora-reader"><strong>📖 Yora Reader</strong></a><br />
       <sub>Read manga locally &amp; crop HD panels</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" valign="top" width="25%">
       <strong>03 · Design</strong><br />
       <a href="https://github.com/yoratsuki/yora-paint"><strong>🎨 Yora Paint</strong></a><br />
       <sub>Build thumbnails, label boxes &amp; overlays</sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" valign="top" width="25%">
       <strong>04 · Produce</strong><br />
       <a href="https://github.com/yoratsuki/yora-studio"><strong>🎬 Yora Studio</strong></a><br />
       <sub>Sync panels, edit timeline &amp; export video</sub>
