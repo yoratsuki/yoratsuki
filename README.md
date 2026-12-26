@@ -60,7 +60,7 @@ Four connected local Node.js apps designed to take an anime/manga video from raw
     <td width="50%" valign="top">
       <h3>✍️ <a href="https://github.com/yoratsuki/yora-script">Yora Script</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/v1.8.2-38BDF8?style=flat-square&labelColor=0B132B" alt="v1.8.2" />
+        <img src="https://img.shields.io/badge/v1.8.3-38BDF8?style=flat-square&labelColor=0B132B" alt="v1.8.3" />
         <img src="https://img.shields.io/badge/zero--dep-10B981?style=flat-square&labelColor=0B132B" alt="zero-dep" />
         <img src="https://img.shields.io/badge/MIT-F59E0B?style=flat-square&labelColor=0B132B" alt="MIT" />
       </p>
