@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Yora (@yoratsuki) — Content Creator &amp; Indie Tool Builder</title>
+  <desc id="desc">Midnight navy and cyan banner showcasing the Yora Creator Suite: Script, Reader, Paint, and Studio.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060B18" />
+      <stop offset="52%" stop-color="#0B132B" />
+      <stop offset="100%" stop-color="#112247" />
+    </linearGradient>
+
+    <radialGradient id="glowRight" cx="79%" cy="42%" r="36%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0B132B" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowLeft" cx="14%" cy="20%" r="40%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0B132B" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="28%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="68%" stop-color="#0EA5E9" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="moonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="55%" stop-color="#7DD3FC" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E3A6D" stroke-width="0.6" stroke-opacity="0.32" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="280" rx="20" />
+    </clipPath>
+
+    <mask id="crescentMask">
+      <rect x="880" y="40" width="160" height="160" fill="white" />
+      <circle cx="972" cy="100" r="36" fill="black" />
+    </mask>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#bg)" />
+    <rect x="0" y="0" width="1200" height="280" fill="url(#grid)" />
+    <rect x="0" y="0" width="1200" height="280" fill="url(#glowLeft)" />
+    <rect x="0" y="0" width="1200" height="280" fill="url(#glowRight)" />
+
+    <!-- Top highlight accent line -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#topLine)" />
+
+    <!-- Vertical subtle divider -->
+    <line x1="718" y1="44" x2="718" y2="236" stroke="#233563" stroke-width="1" stroke-opacity="0.65" />
+
+    <!-- Left Content -->
+    <g font-family="'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+      <!-- Eyebrow -->
+      <circle cx="66" cy="59" r="3.5" fill="#38BDF8" />
+      <text x="78" y="63" font-size="12" font-weight="700" letter-spacing="2.4" fill="#38BDF8">CREATOR ECOSYSTEM  ·  INDONESIA</text>
+
+      <!-- Main Name -->
+      <text x="62" y="122" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">Hi, I'm Yora</text>
+
+      <!-- Handle Pill -->
+      <rect x="424" y="88" width="116" height="32" rx="16" fill="#101B38" stroke="#2A467A" stroke-width="1" />
+      <text x="482" y="109" text-anchor="middle" font-size="14" font-weight="600" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, ui-monospace, monospace">@yoratsuki</text>
+
+      <!-- Subtitle -->
+      <text x="64" y="159" font-size="21" font-weight="600" fill="#38BDF8">Content Creator &amp; Indie Tool Builder</text>
+
+      <!-- Description -->
+      <text x="64" y="191" font-size="15" font-weight="400" fill="#94A3B8">Zero-dependency local desktop tools &amp; anime/manga web experiences.</text>
+
+      <!-- Feature Pills -->
+      <g font-size="12.5" font-weight="600" fill="#CBD5E1">
+        <rect x="64" y="216" width="136" height="28" rx="14" fill="#101B38" stroke="#233563" stroke-width="1" />
+        <text x="132" y="234" text-anchor="middle">Zero-Dependency</text>
+
+        <rect x="212" y="216" width="108" height="28" rx="14" fill="#101B38" stroke="#233563" stroke-width="1" />
+        <text x="266" y="234" text-anchor="middle">Local-First</text>
+
+        <rect x="332" y="216" width="136" height="28" rx="14" fill="#101B38" stroke="#233563" stroke-width="1" />
+        <text x="400" y="234" text-anchor="middle">MIT Open Source</text>
+      </g>
+    </g>
+
+    <!-- Right Emblem: Minimalist Crescent Moon (Yoratsuki) + Pipeline -->
+    <g>
+      <!-- Outer Orbital Rings -->
+      <circle cx="952" cy="112" r="74" fill="none" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.16" />
+      <circle cx="952" cy="112" r="60" fill="none" stroke="#38BDF8" stroke-width="1" stroke-dasharray="4 6" stroke-opacity="0.32" />
+
+      <!-- Crescent Moon -->
+      <circle cx="952" cy="112" r="42" fill="url(#moonGrad)" mask="url(#crescentMask)" />
+
+      <!-- Subtle Twinkling Stars -->
+      <path d="M 1018 72 L 1021 80 L 1029 83 L 1021 86 L 1018 94 L 1015 86 L 1007 83 L 1015 80 Z" fill="#E0F2FE" opacity="0.9" />
+      <path d="M 885 80 L 887 85 L 892 87 L 887 89 L 885 94 L 883 89 L 878 87 L 883 85 Z" fill="#7DD3FC" opacity="0.75" />
+      <circle cx="1002" cy="144" r="2.2" fill="#38BDF8" opacity="0.8" />
+      <circle cx="898" cy="148" r="1.8" fill="#BAE6FD" opacity="0.65" />
+      <circle cx="988" cy="56" r="1.6" fill="#38BDF8" opacity="0.6" />
+
+      <!-- Label -->
+      <text x="952" y="201" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="3.2" fill="#64748B">YORA CREATOR SUITE</text>
+
+      <!-- Mini 4-App Workflow Pills -->
+      <g font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">
+        <!-- Script -->
+        <rect x="760" y="216" width="84" height="28" rx="14" fill="#101B38" stroke="#2E4F87" stroke-width="1" />
+        <circle cx="778" cy="230" r="3" fill="#38BDF8" />
+        <text x="807" y="234" text-anchor="middle">Script</text>
+
+        <text x="852" y="234" text-anchor="middle" font-size="12" fill="#38BDF8">›</text>
+
+        <!-- Reader -->
+        <rect x="860" y="216" width="86" height="28" rx="14" fill="#101B38" stroke="#2E4F87" stroke-width="1" />
+        <circle cx="878" cy="230" r="3" fill="#38BDF8" />
+        <text x="908" y="234" text-anchor="middle">Reader</text>
+
+        <text x="954" y="234" text-anchor="middle" font-size="12" fill="#38BDF8">›</text>
+
+        <!-- Paint -->
+        <rect x="962" y="216" width="76" height="28" rx="14" fill="#101B38" stroke="#2E4F87" stroke-width="1" />
+        <circle cx="979" cy="230" r="3" fill="#38BDF8" />
+        <text x="1006" y="234" text-anchor="middle">Paint</text>
+
+        <text x="1046" y="234" text-anchor="middle" font-size="12" fill="#38BDF8">›</text>
+
+        <!-- Studio -->
+        <rect x="1054" y="216" width="86" height="28" rx="14" fill="#101B38" stroke="#2E4F87" stroke-width="1" />
+        <circle cx="1072" cy="230" r="3" fill="#10B981" />
+        <text x="1102" y="234" text-anchor="middle">Studio</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Card Border -->
+  <rect x="1" y="1" width="1198" height="278" rx="19" fill="none" stroke="#1E3A6D" stroke-width="1.5" />
+</svg>
