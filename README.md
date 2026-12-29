@@ -31,7 +31,7 @@ Four connected local Node.js apps designed to take an anime/manga video from raw
     <td align="center" valign="top" width="25%">
       <strong>01 · Write</strong><br />
       <a href="https://github.com/yoratsuki/yora-script"><strong>✍️ Yora Script</strong></a><br />
-      <sub>Script, prompt cards, VO timing &amp; teleprompter</sub>
+      <sub>Document sheet, prompt cards, VO timing &amp; Mode Baca</sub>
     </td>
     <td align="center" valign="top" width="25%">
       <strong>02 · Collect</strong><br />
@@ -60,11 +60,11 @@ Four connected local Node.js apps designed to take an anime/manga video from raw
     <td width="50%" valign="top">
       <h3>✍️ <a href="https://github.com/yoratsuki/yora-script">Yora Script</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/v1.8.3-38BDF8?style=flat-square&labelColor=0B132B" alt="v1.8.3" />
-        <img src="https://img.shields.io/badge/zero--dep-10B981?style=flat-square&labelColor=0B132B" alt="zero-dep" />
-        <img src="https://img.shields.io/badge/MIT-F59E0B?style=flat-square&labelColor=0B132B" alt="MIT" />
+        <img src="https://img.shields.io/badge/v2.0.4-62C4F5?style=flat-square&labelColor=1A1D24" alt="v2.0.4" />
+        <img src="https://img.shields.io/badge/zero--dep-4ADE80?style=flat-square&labelColor=1A1D24" alt="zero-dep" />
+        <img src="https://img.shields.io/badge/MIT-F59E0B?style=flat-square&labelColor=1A1D24" alt="MIT" />
       </p>
-      <p>Lightweight Notepad-style local script editor with real-time Voice Over duration calculation (WPM &amp; ellipsis pause weighting), pinned prompt cards (<code>prth.txt</code>), auto <code>BAGIAN</code> outline navigation, and built-in teleprompter mode.</p>
+      <p>Soft Matte Dual-Pane Split Studio script editor with a calm Document Sheet, side-by-side <code>prth.txt</code> prompt cards, real-time VO duration calculator, 3-theme reading mode (<code>Warm Dark</code> / <code>Sepia</code> / <code>Paper</code>), and full non-TXT code/subfolder support.</p>
       <p><code>Node.js</code> · <code>Vanilla JS</code> · <code>SSE</code> · <code>Windows Launcher</code></p>
       <a href="https://github.com/yoratsuki/yora-script"><strong>View Repository →</strong></a>
     </td>
